@@ -1,5 +1,7 @@
 # RechnungsRadar
 
+**Live demo: https://rechnungsradar.vercel.app** (the demo inbox loads with one click, nothing is uploaded anywhere)
+
 Intake checks for German e-invoices (XRechnung and ZUGFeRD), running entirely in the browser. Drop an invoice on the desk and it gets a verdict stamp (checked, look again, suspicious, rejected) with every finding written as a pencil note next to the field it is about.
 
 I built it to see how far a deterministic, auditable checker can go before an LLM is needed at all. The LLM part is optional, bring-your-own-key, and only ever sees the findings, never the invoice.
